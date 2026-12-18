@@ -52,6 +52,7 @@
   "faq_schema": null,
   "seo_description": "Discover the best non GamStop casinos for UK players in 2026. Compare casino bonuses, payment methods, game selection and withdrawal options. 18+.",
   "redirect_site": null,
+  "class_salt": null,
   "hero_title": "Best Non GamStop Casinos in the UK 2026",
   "hero_subtitle": null,
   "hero_badge": null,
@@ -173,8 +174,8 @@
   ],
   "FAQ": null,
   "url": "www.fensbiosphere.org.uk",
-  "_generated_at": "2026-12-14T13:15:29.611Z",
+  "_generated_at": "2026-12-18T16:36:31.976Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-14T13:15:30.436Z",
-  "_deploy_trigger": "kmqp3"
+  "_last_deploy": "2026-12-18T16:36:32.922Z",
+  "_deploy_trigger": "jleppv"
 }
